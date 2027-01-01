@@ -466,7 +466,7 @@ def render_langs(stats: dict, theme_name: str) -> str:
             f'<text x="{x + 180}" y="{y}" text-anchor="end" font-family="\'SFMono-Regular\', ui-monospace, Consolas, Menlo, monospace" font-size="12" fill="{t["card_muted"]}">{pct_str}</text>'
         )
 
-    note = "Public non-fork repositories · auto-updated via GitHub API"
+    note = "Public non-fork repositories · via GitHub GraphQL API"
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="440" height="196" viewBox="0 0 440 196" role="img" aria-label="Most used languages">
   <defs>
