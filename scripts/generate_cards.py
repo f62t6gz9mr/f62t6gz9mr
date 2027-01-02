@@ -17,9 +17,9 @@ from pathlib import Path
 
 USERNAME = os.environ.get("PROFILE_USERNAME", "f62t6gz9mr")
 DISPLAY_NAME = os.environ.get("PROFILE_DISPLAY_NAME", "f62t6gz9mr")
-ROLE_LINE = os.environ.get("PROFILE_ROLE", "Systems & AI Infra Builder")
+ROLE_LINE = os.environ.get("PROFILE_ROLE", "AI Infra · Agent Engineering · Full-Stack")
 SUB_LINE = os.environ.get(
-    "PROFILE_TAGLINE", "local LLM engines · 3D web sim · Windows tools"
+    "PROFILE_TAGLINE", "CUDA & LLM gateways · MCP/AX agents · 3D sim & security"
 )
 
 ROOT = Path(__file__).resolve().parent.parent

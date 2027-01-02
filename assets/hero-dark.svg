@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Hi there, I'm f62t6gz9mr — Systems &amp; AI Infra Builder">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Hi there, I'm f62t6gz9mr — AI Infra · Agent Engineering · Full-Stack">
   <defs>
     <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0d1526"/>
@@ -48,8 +48,8 @@
       <tspan fill="#f1f5f9">I&apos;m </tspan><tspan fill="#60a5fa">f62t6gz9mr</tspan>
     </text>
 
-    <text x="52" y="220" font-size="19" font-weight="600" fill="#cbd5e1">Systems &amp; AI Infra Builder</text>
-    <text x="52" y="248" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="12.5" fill="#8aa0be">local LLM engines · 3D web sim · Windows tools</text>
+    <text x="52" y="220" font-size="19" font-weight="600" fill="#cbd5e1">AI Infra · Agent Engineering · Full-Stack</text>
+    <text x="52" y="248" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="12.5" fill="#8aa0be">CUDA &amp; LLM gateways · MCP/AX agents · 3D sim &amp; security</text>
   </g>
 
   <!-- Right macOS-style code card -->
